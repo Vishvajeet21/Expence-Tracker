@@ -1,0 +1,8 @@
+id,Date,Description,Category,Amount,PaymentMethod,Notes
+
+exp_1792141384720,2026-10-16,Lunch,Food,500.0,UPI,
+exp_1792141437423,2026-10-14,Groceries,Food,500.0,UPI,
+exp_1792141452289,2026-10-15,Electricity Bill,Bills,1000.0,UPI,
+exp_1792141650820,2026-10-16,Coffee,Food,50.0,Cash,
+exp_1792141706977,2026-10-16,Lunch,Food,4999.63,UPI,
+exp_1796657437831,2026-12-07,Lunch,Food,1000.0,UPI,
